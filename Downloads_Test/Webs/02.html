@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>龙迪勇学术脉络与论文关系 — 结构化视图</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.6.1/mermaid.min.js"></script>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: #f8f9fa; color: #2c3e50; line-height:1.8;
+    max-width: 1100px; margin: 0 auto; padding: 20px;
+  }
+  h1 {
+    text-align: center; font-size: 1.6em; padding: 30px 0 10px;
+    border-bottom: 3px solid #34495e; margin-bottom: 30px;
+  }
+  h2 {
+    font-size: 1.2em; color: #2c3e50; margin: 40px 0 15px;
+    padding-left: 12px; border-left: 4px solid #3498db;
+  }
+  h3 {
+    font-size: 1em; color: #555; margin: 25px 0 10px;
+  }
+  .mermaid {
+    background: #fff; border-radius: 8px; padding: 20px; margin: 15px 0;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08); overflow-x: auto;
+  }
+  .card-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 15px; margin: 15px 0;
+  }
+  .card {
+    background: #fff; border-radius: 8px; padding: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+  .card h3 { margin-top:0; font-size:1em; color:#2c3e50; }
+  .card .meta { font-size:0.82em; color:#888; margin-bottom:8px; }
+  .card p { font-size:0.9em; color:#555; }
+  .paper-ref {
+    background: #eaf2f8; border-left: 3px solid #3498db;
+    padding: 8px 12px; border-radius: 0 6px 6px 0; margin: 6px 0;
+    font-size: 0.85em;
+  }
+  .book-ref {
+    background: #fef9e7; border-left: 3px solid #f1c40f;
+    padding: 8px 12px; border-radius: 0 6px 6px 0; margin: 6px 0;
+    font-size: 0.85em;
+  }
+  .note {
+    background: #e8f8f5; border-left: 3px solid #1abc9c;
+    padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 12px 0;
+    font-size: 0.9em;
+  }
+  .relation-table {
+    width:100%; border-collapse:collapse; margin:15px 0; font-size:0.85em;
+  }
+  .relation-table th {
+    background:#34495e; color:#fff; padding:10px 12px; text-align:left;
+  }
+  .relation-table td {
+    padding:10px 12px; border-bottom:1px solid #e0e0e0;
+  }
+  .relation-table tr:nth-child(even) { background:#fafafa; }
+  .relation-table tr:nth-child(odd) { background:#fff; }
+  footer {
+    text-align:center; color:#999; font-size:0.8em; margin-top:50px; padding:20px 0;
+  }
+</style>
+</head>
+<body>
+
+<h1>龙迪勇学术脉络与论文间关系<br>
+<span style="font-size:0.6em;font-weight:normal;color:#888;">以《"出位之思"与跨媒介叙事》(2019) 为枢纽的结构化视图</span></h1>
+
+<!-- ==================== 图一：学术发展全景 ==================== -->
+<h2>一、学术发展全景：时间线与知识累积</h2>
+<div class="mermaid">
+timeline
+    title 龙迪勇学术演进（2002—2025）
+    2002—2006 空间叙事萌芽 : 《叙述：词与事》(2002)
+                      : 《空间形式》(2005)
+                      : 《叙事学研究的空间转向》(2006)
+    2007—2010 跨媒介意识萌生 : 《时间性叙事媒介的空间表现》(2007)
+                              : 《图像叙事：空间的时间化》(2007)
+                              : 《图像叙事与文字叙事》(2008)
+    2011—2015 空间叙事体系确立 : 《空间叙事研究》(2014) 入选国家成果文库
+    2016—2019 跨媒介理论突破 : "出位之思"与跨媒介叙事 (2019)
+                              : 从图像到文学 (2019)
+    2020—2024 跨媒介体系化 : 《跨媒介叙事研究》(2024)
+    2025 艺术叙事综合 : 《艺术叙事学》(2025)
+</div>
+
+<!-- ==================== 图二：核心概念演进图谱 ==================== -->
+<h2>二、核心概念流变：一个概念如何生长为理论体系</h2>
+<div class="mermaid">
+graph TB
+    subgraph 萌芽期["2007—2010：萌芽期"]
+        A1["时间性媒介<br/>如何表现空间？"]
+        A2["图像如何<br/>完成叙事？"]
+    end
+
+    subgraph 奠基期["2011—2015：空间叙事体系"]
+        B1["空间叙事学<br/>《空间叙事研究》(2014)"]
+    end
+
+    subgraph 突破期["2016—2019：跨媒介理论突破"]
+        C1["<b>枢纽论文</b><br/>'出位之思'与跨媒介叙事<br/>2019·文艺理论研究"]
+        C2["案例论文<br/>从图像到文学<br/>2019·社会科学研究"]
+    end
+
+    subgraph 体系化["2020—2024：体系化"]
+        D1["《跨媒介叙事研究》<br/>2024·四川大学出版社<br/>15章 / 464页"]
+    end
+
+    subgraph 综合期["2025：艺术叙事综合"]
+        E1["《艺术叙事学》<br/>2025·浙江工商大学出版社"]
+    end
+
+    A1 --> B1
+    A2 --> B1
+    B1 --> C1
+    C1 <-->|"理论—案例<br/>双翼互证"| C2
+    C1 -->|"直接复用为<br/>第二章"| D1
+    C2 -->|"直接复用为<br/>第十一章"| D1
+    C1 --> E1
+    D1 --> E1
+
+    style C1 fill:#e74c3c,color:#fff,stroke:#c0392b,stroke-width:2px
+    style C2 fill:#e67e22,color:#fff
+    style D1 fill:#f39c12,color:#fff
+    style B1 fill:#3498db,color:#fff
+    style E1 fill:#2ecc71,color:#fff
+</div>
+
+<div class="note">
+<strong>核心演进逻辑：</strong>
+从"空间叙事学"到"跨媒介叙事理论"的转变，并非学科切换，而是同一问题的深化。龙迪勇意识到：小说中的"空间叙事"之所以可能，本质上是语词这种时间性媒介在追求空间效果——这恰恰是"出位之思"。因此，空间叙事本身就是跨媒介叙事的一个子类。
+</div>
+
+<!-- ==================== 图三：两篇2019论文的互构关系 ==================== -->
+<h2>三、两篇2019年论文：理论篇与案例篇的镜像结构</h2>
+<div class="mermaid">
+graph LR
+    subgraph 理论篇["理论篇：'出位之思'与跨媒介叙事<br/>文艺理论研究 2019(3):184-196"]
+        T1["§0 引言<br/>跨艺术比较的<br/>方法论困境"]
+        T2["§1 绘画与雕塑之争<br/>媒介越位的<br/>艺术史起点"]
+        T3["§2 '出位之思'<br/>美学原理的<br/>系统阐发"]
+        T4["§3 跨媒介叙事<br/>叙事学的<br/>理论落地"]
+        T1 --> T2 --> T3 --> T4
+    end
+
+    subgraph 案例篇["案例篇：从图像到文学<br/>社会科学研究 2019(2):164-176"]
+        E1["§0 引言<br/>'艺格敷词'的<br/>概念溯源"]
+        E2["§1 艺格敷词与诗画互通<br/>记忆术传统中的<br/>语词—图像关系"]
+        E3["§2 文学特性与跨媒介叙事<br/>以文述图作为<br/>'出位之思'的实例"]
+        E4["§3 艺格敷词与文学描写<br/>修辞传统中的<br/>跨媒介遗产"]
+        E1 --> E2 --> E3 --> E4
+    end
+
+    T3 -.->|"提供美学<br/>理论基础"| E3
+    E2 -.->|"提供历史<br/>案例支撑"| T4
+
+    style T3 fill:#c0392b,color:#fff
+    style E3 fill:#c0392b,color:#fff
+</div>
+
+<div class="note">
+<strong>互构关系说明：</strong>
+两篇论文发表于同一年的不同期刊，构成"理论—案例"的镜像结构。"出位之思"与跨媒介叙事搭建理论框架，"从图像到文学"则将此框架应用于西方"艺格敷词"（ekphrasis）传统的具体分析。前者回答"跨媒介叙事是什么、何以可能"，后者回答"它在历史上如何具体展开"。
+</div>
+
+<!-- ==================== 图四：枢纽论文与《跨媒介叙事研究》各章映射 ==================== -->
+<h2>四、从单篇论文到体系专著：《跨媒介叙事研究》(2024) 的章节来源</h2>
+
+<table class="relation-table">
+  <tr>
+    <th style="width:25%">《跨媒介叙事研究》章节</th>
+    <th style="width:35%">对应前期论文 / 概念来源</th>
+    <th style="width:40%">关系性质</th>
+  </tr>
+  <tr>
+    <td>导论：前推与主导</td>
+    <td>穆卡洛夫斯基"前推"、雅各布森"主导"、巴赫金"艺术时空体"</td>
+    <td>新增理论工具，补充"出位之思"的美学基础</td>
+  </tr>
+  <tr>
+    <td>第一章：空间叙事本质上是一种跨媒介叙事</td>
+    <td>《空间叙事研究》(2014)；2007年诸论文</td>
+    <td>将早期空间叙事学重新阐释为跨媒介叙事</td>
+  </tr>
+  <tr style="background:#fdecea !important;">
+    <td><strong>第二章：出位之思与跨媒介叙事</strong></td>
+    <td><strong>← 枢纽论文"出位之思"与跨媒介叙事 (2019) 全文</strong></td>
+    <td><strong>直接复用，新增第四节"文学艺术的杂交能量"</strong></td>
+  </tr>
+  <tr>
+    <td>第三章：视觉形象与小说的跨媒介叙事</td>
+    <td>"时间性叙事媒介的空间表现"(2007)；《空间叙事研究》一、二章</td>
+    <td>扩展深化</td>
+  </tr>
+  <tr>
+    <td>第四章：小说中的描写及其跨媒介叙事</td>
+    <td>新论（以左拉、福楼拜为中心案例）</td>
+    <td>全新内容</td>
+  </tr>
+  <tr>
+    <td>第五章：模仿律与跨媒介叙事</td>
+    <td>"图像叙事与文字叙事"(2008)；《空间叙事研究》十、十一章</td>
+    <td>扩展深化</td>
+  </tr>
+  <tr>
+    <td>第六章：时间与媒介</td>
+    <td>"图像叙事：空间的时间化"(2007)；《空间叙事研究》九、十章</td>
+    <td>扩展深化</td>
+  </tr>
+  <tr>
+    <td>第七章：西方小说的音乐叙事</td>
+    <td>枢纽论文的§2"一切艺术都力求取得音乐的属性"</td>
+    <td>从一句话原理展开为专章</td>
+  </tr>
+  <tr>
+    <td>第八章：世系、宗庙与中国历史叙事传统</td>
+    <td>"历史叙事的空间基础"(2009)；"世系、宗庙与中国历史叙事传统"(2016)</td>
+    <td>扩展深化</td>
+  </tr>
+  <tr>
+    <td>第九章：从戏剧表演到图像再现</td>
+    <td>国家社科基金项目阶段性成果</td>
+    <td>汉画像石的新案例研究</td>
+  </tr>
+  <tr>
+    <td>第十章：建筑空间与叙事文本</td>
+    <td>"建筑空间与中国文学叙事传统"(2014)</td>
+    <td>扩展深化</td>
+  </tr>
+  <tr style="background:#fef5e7 !important;">
+    <td><strong>第十一章：从图像到文学</strong></td>
+    <td><strong>← 案例论文"从图像到文学"(2019) 全文</strong></td>
+    <td><strong>直接复用</strong></td>
+  </tr>
+  <tr>
+    <td>第十二—十四章：浪漫主义文学的跨媒介叙事 / 总体艺术 / 图文一体</td>
+    <td>新论（国家社科基金重大项目子课题成果）</td>
+    <td>全新内容，覆盖浪漫主义—现代主义过渡</td>
+  </tr>
+  <tr>
+    <td>第十五章：乔伊斯小说的跨媒介叙事</td>
+    <td>新论</td>
+    <td>全新内容，"灵显"概念的跨媒介阐释</td>
+  </tr>
+</table>
+
+<div class="note">
+<strong>结构观察：</strong>
+枢纽论文作为第二章位居全书核心位置（全书共15章+导论），与第十一章（案例论文）形成"理论—案例"的平行结构。两篇2019年论文是全书仅有的两篇被直接复用的已发表论文，其余各章均为扩展深化或全新写作。这表明2019年是龙迪勇跨媒介叙事理论成熟的"临界点"。
+</div>
+
+<!-- ==================== 图五：理论工具层级 ==================== -->
+<h2>五、理论工具箱：多层概念的嵌套关系</h2>
+<div class="mermaid">
+graph TD
+    subgraph 终极美学目标["终极美学目标"]
+        L1["一切艺术都力求取得<br/>音乐的属性<br/><small>（佩特）</small>"]
+    end
+
+    subgraph 美学动力学["美学动力学"]
+        L2["<b>出位之思</b><br/>Andersstreben<br/><small>媒介在保持本位的同时<br/>追求他种媒介的美学效果</small>"]
+    end
+
+    subgraph 叙事学操作["叙事学操作概念"]
+        L3["跨媒介叙事<br/><small>'出位之思'在叙事领域的实现</small>"]
+        L4["空间叙事<br/><small>语词媒介追求空间效果<br/>的跨媒介叙事特例</small>"]
+        L5["艺格敷词<br/><small>语词追求图像效果的<br/>跨媒介叙事传统</small>"]
+        L6["音乐叙事<br/><small>语词追求音乐效果的<br/>跨媒介叙事</small>"]
+        L7["建筑叙事<br/><small>文学模仿建筑空间结构<br/>的跨媒介叙事</small>"]
+    end
+
+    subgraph 分析工具["分析工具"]
+        L8["前推 / 主导<br/><small>穆卡洛夫斯基 / 雅各布森</small>"]
+        L9["艺术时空体<br/><small>巴赫金</small>"]
+        L10["模仿律<br/><small>塔尔德</small>"]
+    end
+
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L3 --> L5
+    L3 --> L6
+    L3 --> L7
+    L8 --> L3
+    L9 --> L3
+    L10 --> L3
+
+    style L2 fill:#c0392b,color:#fff,stroke:#7b241c,stroke-width:3px
+    style L3 fill:#e74c3c,color:#fff
+    style L4 fill:#e67e22,color:#fff
+    style L5 fill:#e67e22,color:#fff
+    style L6 fill:#e67e22,color:#fff
+    style L7 fill:#e67e22,color:#fff
+</div>
+
+<div class="note">
+<strong>"出位之思"何以成为枢纽：</strong>
+它是全体系中承上启下的关节——向上接通佩特的"音乐终极目标"说（美学理想），向下打通各类具体跨媒介叙事形态（叙事操作），从《空间叙事研究》到《跨媒介叙事研究》的十五年间，龙迪勇反复调用的正是这一个核心概念。它既是美学原理，又是方法论工具。
+</div>
+
+<!-- ==================== 图六：单篇论文→三本专著 ==================== -->
+<h2>六、一部三部曲：从空间叙事到跨媒介叙事再到艺术叙事</h2>
+
+<div class="card-grid">
+  <div class="card">
+    <h3>《空间叙事研究》(2014)</h3>
+    <div class="meta">生活·读书·新知三联书店 · 531页</div>
+    <p>核心问题：<strong>叙事中的空间维度</strong>如何运作？</p>
+    <p>关键概念：空间形式、主题—并置叙事、分形叙事、空间表征法</p>
+    <p>跨媒介含量：<span style="color:#e67e22">★★☆</span>（第9-11章论图像叙事，已隐含跨媒介意识）</p>
+    <div class="paper-ref">枢纽论文与此书关系：枢纽论文的§3"跨媒介叙事"将空间叙事重新解释为跨媒介叙事的子类——这是对此书的理论升级。</div>
+  </div>
+
+  <div class="card" style="border:2px solid #c0392b;">
+    <h3>《跨媒介叙事研究》(2024)</h3>
+    <div class="meta">四川大学出版社 · 464页</div>
+    <p>核心问题：不同媒介之间的<strong>相互模仿</strong>如何产生叙事效果？</p>
+    <p>关键概念：出位之思、前推/主导、艺术时空体、模仿律</p>
+    <p>跨媒介含量：<span style="color:#e74c3c">★★★★★</span>（全书主题）</p>
+    <div class="paper-ref" style="border-left-color:#c0392b;">枢纽论文即为此书第二章全文，是全书理论架构的核心模块。</div>
+  </div>
+
+  <div class="card">
+    <h3>《艺术叙事学》(2025)</h3>
+    <div class="meta">浙江工商大学出版社 · 248页</div>
+    <p>核心问题：叙事学如何从<strong>文学领域</strong>扩展至<strong>全部艺术门类</strong>？</p>
+    <p>关键概念：文学叙事、图像叙事、电影叙事、音乐叙事、戏剧叙事、新媒介叙事</p>
+    <p>跨媒介含量：<span style="color:#2ecc71">★★★★★</span>（各艺术门类的叙事学整合）</p>
+    <div class="paper-ref" style="border-left-color:#2ecc71;">枢纽论文为此书提供了"出位之思"这一跨艺术比较的"共同因素"，使各门类叙事学的整合成为可能。</div>
+  </div>
+</div>
+
+<div class="mermaid">
+graph LR
+    A["空间叙事研究<br/>2014"] -->|"空间叙事 =<br/>一种跨媒介叙事"| B["<b>枢纽论文</b><br/>'出位之思'与<br/>跨媒介叙事<br/>2019"]
+    B -->|"直接复用 +<br/>15章扩展"| C["跨媒介叙事研究<br/>2024"]
+    B -->|"从叙事学到<br/>总体艺术学"| D["艺术叙事学<br/>2025"]
+    A -.->|"空间叙事学<br/>作为子领域"| C
+    C -->|"文学→图像→<br/>电影→音乐→戏剧"| D
+
+    style B fill:#c0392b,color:#fff,stroke:#7b241c,stroke-width:3px
+</div>
+
+<!-- ==================== 图七：与龙迪勇其他单篇论文的关系 ==================== -->
+<h2>七、枢纽论文与龙迪勇其他单篇论文的关系网络</h2>
+<div class="mermaid">
+graph TD
+    HUB["<b>枢纽论文</b><br/>'出位之思'与跨媒介叙事<br/>2019"]:::hub
+
+    subgraph 前期准备["前期准备 (2007—2016)"]
+        P1["时间性叙事媒介的空间表现<br/>2007"]:::pre
+        P2["图像叙事：空间的时间化<br/>2007"]:::pre
+        P3["图像叙事与文字叙事<br/>2008"]:::pre
+        P4["建筑空间与中国文学叙事传统<br/>2014"]:::pre
+        P5["世系、宗庙与中国历史叙事传统<br/>2016"]:::pre
+    end
+
+    subgraph 同期作品["同期作品 (2019)"]
+        S1["从图像到文学<br/>2019"]:::same
+    end
+
+    subgraph 后期展开["后期展开 (2024—2025)"]
+        L1["雕塑与绘画的相互模仿<br/>2025"]:::post
+    end
+
+    P1 -->|"'出位之思'在<br/>第三章首次出现"| HUB
+    P2 -->|"图像叙事的<br/>时间—空间辩证法"| HUB
+    P3 -->|"图像与语词的<br/>相互模仿问题"| HUB
+    P4 -->|"建筑空间作为<br/>跨媒介叙事案例"| HUB
+    HUB <-->|"理论—案例互构"| S1
+    HUB -->|"方法论框架"| L1
+    HUB -->|"理论框架"| P4
+    HUB -->|"理论框架"| P5
+
+    classDef hub fill:#c0392b,color:#fff,stroke:#7b241c,stroke-width:3px
+    classDef pre fill:#3498db,color:#fff
+    classDef same fill:#e67e22,color:#fff
+    classDef post fill:#2ecc71,color:#fff
+</div>
+
+<!-- ==================== 图八：概念时间线对照 ==================== -->
+<h2>八、关键概念的出现与成熟时间线</h2>
+<div class="mermaid">
+gantt
+    title 龙迪勇关键概念的出现与成熟
+    dateFormat YYYY
+    axisFormat %Y
+
+    section 空间叙事
+    空间转向意识            :2005, 2y
+    空间叙事学体系建构      :2007, 7y
+    《空间叙事研究》出版     :milestone, 2014, 0y
+    反思为跨媒介叙事子类     :2019, 2y
+
+    section 出位之思
+    首次出现(空间叙事研究)   :crit, 2014, 0y
+    系统阐发(枢纽论文)       :crit, 2019, 0y
+    扩展为专书核心概念       :2024, 1y
+
+    section 跨媒介叙事
+    意识萌生(2007论文)       :2007, 3y
+    研讨会综述                :2008, 0y
+    理论突破(枢纽论文)        :crit, 2019, 0y
+    体系化(跨媒介叙事研究)    :2024, 1y
+
+    section 艺术叙事学
+    各艺术门类叙事研究积累   :2014, 10y
+    《艺术叙事学》出版        :milestone, 2025, 0y
+</div>
+
+<!-- ==================== 总结 ==================== -->
+<h2>九、总结：枢纽论文在龙迪勇学术体系中的三重角色</h2>
+
+<div class="card-grid">
+  <div class="card">
+    <h3>角色一：承上启下的"铰链"</h3>
+    <p>向前连接《空间叙事研究》(2014)，将"空间叙事"重新界定为跨媒介叙事的一个子类，完成了从空间叙事学到跨媒介叙事理论的范式升级。</p>
+    <p>向后开启《跨媒介叙事研究》(2024)和《艺术叙事学》(2025)，为后续所有跨媒介叙事具体案例研究提供了统一的美学基础和分析框架。</p>
+  </div>
+  <div class="card">
+    <h3>角色二：理论—案例的"双翼"</h3>
+    <p>与同年的"从图像到文学"(2019)构成"理论—案例"的镜像互补结构。前者从抽象原理出发（绘画与雕塑之争→出位之思→跨媒介叙事），后者从具体传统切入（艺格敷词→诗画互通→跨媒介叙事），二者在"出位之思"这一点上交汇。</p>
+    <p>这一双翼结构在《跨媒介叙事研究》(2024)中被完整保留：第二章=理论篇，第十一章=案例篇。</p>
+  </div>
+  <div class="card">
+    <h3>角色三：概念谱系的"锻造点"</h3>
+    <p>枢纽论文不只是复述佩特和钱锺书的概念，而是完成了从西方"诗画之争"传统→佩特Andersstreben→中国现代美学（钱锺书、朱光潜、叶维廉）→叙事学应用的跨文化理论锻造。</p>
+    <p>这种"锻造"使得"出位之思"从一个西方美学概念变成了中国跨媒介叙事研究可以自如运用的理论工具。</p>
+  </div>
+</div>
+
+<footer>
+  数据来源：CNKI、万方、国家社科基金项目数据库、东南大学艺术学院官网、各出版社书目信息 · 整理于 2026年5月
+</footer>
+
+<script>
+mermaid.initialize({
+  startOnLoad: true,
+  theme: 'default',
+  securityLevel: 'loose',
+  flowchart: { useMaxWidth: true, htmlLabels: true, curve: 'basis' },
+  gantt: { useMaxWidth: true }
+});
+</script>
+</body>
+</html>
