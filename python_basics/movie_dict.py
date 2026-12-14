@@ -13,8 +13,8 @@ my_movies = {
 
 # movie_name 是键，score 是值，.items() 负责把它们一对一对拿出来
 
-for movie_name,score in my_movies.items():
-    print(f"电影：{movie_name},评分：{score}")
+# for movie_name,score in my_movies.items():
+#    print(f"电影：{movie_name},评分：{score}")
 
 # 3.循环 + 判断
 
