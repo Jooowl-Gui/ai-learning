@@ -14,7 +14,8 @@ else:
         ".png": "Images",
         ".html":"Webs",
         ".docx":"Documents",
-        ".pdf": "PDFs"
+        ".pdf": "PDFs",
+        ".webp":"Images"
     }
 
     # 3. 遍历目标文件夹里的所有内容
