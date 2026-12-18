@@ -6,7 +6,7 @@ from openai import OpenAI
 # 1. 安全读取密钥（沿用之前的方式）
 
 env_path = Path(__file__).resolve().parent.parent / ".env"
-load_dotenv(env_path)
+load_dotenv(env_path,override=True)
 
 API_KEY = os.getenv("DEEPSEEK_API_KEY")
 if not API_KEY:
